@@ -164,14 +164,12 @@ This is an open-source ESP32 project, released under the MIT license, allowing a
 
 We hope this project helps everyone understand AI hardware development and apply rapidly evolving large language models to real hardware devices.
 
-If you have any ideas or suggestions, please feel free to raise Issues or join our [Discord](discord.com/users/bruce00874_33956) or QQ group: 1034828326
+If you have any ideas or suggestions, please feel free to raise Issues or join our [Discord](discord.com/users/bruce00874_33956)
 
-## Star History
-
-<a href="https://star-history.com/#brucelee070195/LLM-AI-Chatbot&Date">
-  <img alt="Star History Chart"
-       src="https://api.star-history.com/svg?repos=brucelee070195/LLM-AI-Chatbot&type=Date" />
-</a>
+ <!-- <a href="https://star-history.com/#brucelee070195/LLM-AI-Chatbot&Date"> -->
+  <!-- <img alt="Star History Chart" -->
+       <!-- src="https://api.star-history.com/svg?repos=brucelee070195/LLM-AI-Chatbot&type=Date" /> -->
+<!-- </a> -->
 
 <!-- <a href="https://star-history.com/#78/xiaozhi-esp32&Date">
  <picture>
