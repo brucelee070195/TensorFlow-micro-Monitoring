@@ -166,10 +166,6 @@ We hope this project helps everyone understand AI hardware development and apply
 
 If you have any ideas or suggestions, please feel free to raise Issues or join our [Discord](discord.com/users/bruce00874_33956)
 
- <!-- <a href="https://star-history.com/#brucelee070195/LLM-AI-Chatbot&Date"> -->
-  <!-- <img alt="Star History Chart" -->
-       <!-- src="https://api.star-history.com/svg?repos=brucelee070195/LLM-AI-Chatbot&type=Date" /> -->
-<!-- </a> -->
 
 <!-- <a href="https://star-history.com/#78/xiaozhi-esp32&Date">
  <picture>
