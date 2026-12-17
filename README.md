@@ -177,3 +177,9 @@ If you have any ideas or suggestions, please feel free to raise Issues or join o
 ## Contact
 
 - [Discord](https://discord.com/users/bruce00874_33956)
+## Contact
+
+- [Discord](https://discord.com/users/bruce00874_33956)
+- ## Contact
+
+- [Discord](https://discord.com/users/bruce00874_33956)
